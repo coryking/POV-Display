@@ -15,7 +15,7 @@
 #define LED_3_DATA D6
 #elif defined(ESP32)
 // all three segments are on the same strip
-#define HALL_PIN D1
+#define HALL_PIN 1
 #define LED_CLOCK 9
 #define LED_DATA 7
 #endif

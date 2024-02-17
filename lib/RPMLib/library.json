@@ -1,0 +1,13 @@
+{
+    "name": "RPMLib",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "maintainer": "Your Name <your.email@example.com>",
+    "sentence": "A brief description of the library",
+    "paragraph": "A longer description of the library",
+    "category": "Data Processing",
+    "url": "https://example.com/library-homepage",
+    "architectures": [
+        "*"
+    ]
+}

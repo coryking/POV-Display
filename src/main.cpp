@@ -1,3 +1,8 @@
+#include "sdkconfig.h"
+#include <esp_log.h>
+#include <freertos/FreeRTOS.h>
+#include <freertos/task.h>
+#include <stdio.h>
 #include <SPI.h>
 
 #include "RTOSConfig.h"
@@ -7,7 +12,7 @@
 
 static DisplayController* dc;
 
-void setup()
+extern "C" void app_main()
 {
     int hp = D6;
 
@@ -16,9 +21,4 @@ void setup()
     delay(2500);
     dc = new DisplayController();
     dc->start();
-}
-
-void loop()
-{
-
 }
