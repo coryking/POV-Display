@@ -8,4 +8,4 @@ idf_component_register(SRCS ${app_sources}
     "${CMAKE_SOURCE_DIR}/include"
     "${CMAKE_SOURCE_DIR}/components"
     "${CMAKE_SOURCE_DIR}/.pio/libdeps/esp32/FastLED"
-    REQUIRES "FastLED led_strip_spi")
+    REQUIRES "FastLED")
