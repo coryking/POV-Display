@@ -87,7 +87,6 @@ void Renderer::start()
 #elif defined(ESP32)
     //FastLED.addLeds<SK9822, LED_DATA, LED_CLOCK>(&leds[0], 10); // Use a small, fixed number
 
-    FastLED.addLeds<SK9822, LED_DATA, LED_CLOCK, BGR, DATA_RATE_MHZ(LED_DATA_RATE_MHZ)>(&leds[0], NUM_LEDS);
 #endif
     FastLED.setBrightness(15);
     ESP_LOGD(TAG, "LED set up");
